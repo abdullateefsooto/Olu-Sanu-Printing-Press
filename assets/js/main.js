@@ -231,7 +231,7 @@ function openModal(certType) {
         modalImg.src = './assets/images/2024.png';
         modalTitle.textContent = 'Certificate of Incorporation - OLU-SANU GLOBAL LTD';
     } else if (certType === 'cert-business') {
-        modalImg.src = './assets/images/1979.png';
+        modalImg.src = './assets/images/1979.jpg';
         modalTitle.textContent = 'Business Name Registration - OLU-SANU PAINTING PRESS';
     }
 
