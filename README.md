@@ -2,7 +2,7 @@
 
 **"We Translate Your Imagination Into Reality"**
 
-A modern, responsive corporate website for Olu-Sanu Global Limited — a premium printing press company established in 1979 with over 44 years of excellence in Nigeria.
+A modern, responsive corporate website for Olu-Sanu Global Limited — a premium printing press company established in 1971 with over 55 years of excellence in Nigeria.
 
 ---
 
@@ -23,7 +23,7 @@ A modern, responsive corporate website for Olu-Sanu Global Limited — a premium
 
 Olu-Sanu Global Limited is a well-established printing services company based in **Osun State, Oyo State, and Lagos State, Nigeria**. This website showcases the company's legacy, services, equipment, certifications, and team.
 
-**Founded:** 1979  
+**Founded:** 1971  
 **Location:** Osogbo, Osun State, Nigeria  
 **Services:** Offset Printing, Digital Printing, Wide Format, Merchandise, Finishing, and more.
 
